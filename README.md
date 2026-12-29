@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة sphinx_toolbox للغة APL
 
 مكتبة sphinx_toolbox للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_toolbox`.
